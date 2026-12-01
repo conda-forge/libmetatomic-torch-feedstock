@@ -21,8 +21,8 @@ requirements:
     - cmake
     - ninja
   host:
-    - libmetatensor >=0.2.2,<0.3
-    - libmetatensor-torch >=0.10.0,<0.11
+    - libmetatensor >=0.2.7,<0.3
+    - libmetatensor-torch >=0.10.9,<0.11
     # We build against the CPU version of torch to not have to deal with CUDA
     # compilers (torch's CMake targets tries to find CUDA compilers even when
     # there is no CUDA code to build). This does not impact the `run`
