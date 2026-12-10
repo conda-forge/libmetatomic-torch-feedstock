@@ -1,4 +1,4 @@
-{% set version = "0.1.20" %}
+{% set version = "0.1.21" %}
 
 package:
   name: libmetatomic-torch
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/metatensor/metatomic/releases/download/metatomic-torch-v{{ version }}/metatomic-torch-cxx-{{ version }}.tar.gz
-  sha256: 90a400028ebea9ce5ceeb272aca25825eebd9f872b0e9b0f29cc59ff52521f7d
+  sha256: cfc1177838416f702cbe8a3fdd5fcb20f0800d1603157efc24cbcc21e222adc9
 
 build:
   number: 0
